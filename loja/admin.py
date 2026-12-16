@@ -14,3 +14,6 @@ class EncomendaAdmin(admin.ModelAdmin):
     list_display = ("id", "nome", "data_entrega", "forma", "status")
     list_filter = ("status", "data_entrega")
     inlines = [ItemEncomendaInline]
+
+
+# teste comit
